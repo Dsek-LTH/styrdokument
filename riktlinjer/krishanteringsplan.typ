@@ -268,7 +268,7 @@ Kontaktuppgifterna uppdateras vid nyval av posterna.
   table.hline(stroke: 0.4pt),
   [Husprefekt E-huset],
   [Stefan Höst],
-  [046--222 75 32],
+  [046--222 42 78],
   [#link("mailto:husprefekt@ehuset.lth.se", [husprefekt\ \@ehuset.lth.se])],
   [Husintendent E-huset], [Per-Henrik Rasmussen], [046--222 74 93], [#link("mailto:ph@ehuset.lth.se")],
   [Kurator LTH],
