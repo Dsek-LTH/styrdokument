@@ -11,11 +11,31 @@
     Hela D-sektionens verksamhet.
   ],
   history: (
-    (meeting: "-", change: "Utkast färdigställt", who: "Framtidsutskottet 2021"),
-    (meeting: "HTM1 2023", change: "Uppdaterad enligt motion", who: "Framtidsutskottet 2023"),
-    (meeting: "HTM1 2024", change: "Uppdaterad enligt motion", who: "Framtidsutskottet 2024"),
-    (meeting: "HTM-Val 2025", change: "Uppdaterad enligt motion", who: "Framtidsutskottet 2025"),
-    (meeting: "HTM1 2026", change: "Uppdaterad enligt motion", who: "Framtidsutskottet 2026"),
+    (
+      meeting: [-],
+      change: [Utkast färdigställt],
+      who: [Framtidsutskottet 2021],
+    ),
+    (
+      meeting: [HTM1 2023],
+      change: [Uppdaterad enligt motion],
+      who: [Framtidsutskottet 2023],
+    ),
+    (
+      meeting: [HTM1 2024],
+      change: [Uppdaterad enligt motion],
+      who: [Framtidsutskottet 2024],
+    ),
+    (
+      meeting: [HTM-Val 2025],
+      change: [Uppdaterad enligt motion],
+      who: [Framtidsutskottet 2025],
+    ),
+    (
+      meeting: [HTM1 2026],
+      change: [Uppdaterad enligt motion],
+      who: [Framtidsutskottet 2026],
+    ),
   ),
 )
 

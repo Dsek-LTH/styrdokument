@@ -13,19 +13,19 @@
   ],
   history: (
     (
-      meeting: "S22 2023",
-      change: "Antagen",
-      who: "Axel Svensson",
+      meeting: [S22 2023],
+      change: [Antagen],
+      who: [Axel Svensson],
     ),
     (
-      meeting: "VTM-extra 2026",
-      change: "Uppdaterad för att reflektera praxis",
-      who: "Styrelsen genom David Mitterer Stråhle",
+      meeting: [VTM-extra 2026],
+      change: [Uppdaterad för att reflektera praxis],
+      who: [Styrelsen genom David Mitterer Stråhle],
     ),
     (
-      meeting: "HTM1 2026",
-      change: "Uppdaterad struktur",
-      who: "Dag Hemberg",
+      meeting: [HTM1 2026],
+      change: [Uppdaterad struktur],
+      who: [Dag Hemberg],
     ),
   ),
 )

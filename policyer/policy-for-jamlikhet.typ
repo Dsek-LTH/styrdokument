@@ -13,24 +13,24 @@
   ],
   history: (
     (
-      meeting: "S09 2013",
-      change: "Antagen",
-      who: "-",
+      meeting: [S09 2013],
+      change: [Antagen],
+      who: [-],
     ),
     (
-      meeting: "HTM2 2021",
-      change: "Uppdaterad enl. Policy för Policyer",
-      who: "-",
+      meeting: [HTM2 2021],
+      change: [Uppdaterad enl. Policy för Policyer],
+      who: [-],
     ),
     (
-      meeting: "VTM-extra 2023",
-      change: "Uppdaterad enl. Policy för styrdokument",
-      who: "-",
+      meeting: [VTM-extra 2023],
+      change: [Uppdaterad enl. Policy för styrdokument],
+      who: [-],
     ),
     (
-      meeting: "HTM1 2026",
-      change: "Lade till ett avsnitt om likabehandlingsplaner",
-      who: "Theo Ramsö, Dag Hemberg, Ellen Engblom, Lilly Andersson och Manfred Gustafsson",
+      meeting: [HTM1 2026],
+      change: [Lade till ett avsnitt om likabehandlingsplaner],
+      who: [Theo Ramsö, Dag Hemberg, Ellen Engblom, Lilly Andersson och Manfred Gustafsson],
     ),
   ),
 )

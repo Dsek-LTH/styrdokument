@@ -13,19 +13,19 @@
   ],
   history: (
     (
-      meeting: "SRD 16 vt 2015",
-      change: "Policyn är antagen",
-      who: "-",
+      meeting: [SRD 16 vt 2015],
+      change: [Policyn är antagen],
+      who: [-],
     ),
     (
-      meeting: "VTM-extra 2023",
-      change: "Dokumentet omformades från att vara en policy till att bli en riktlinje",
-      who: "-",
+      meeting: [VTM-extra 2023],
+      change: [Dokumentet omformades från att vara en policy till att bli en riktlinje],
+      who: [-],
     ),
     (
-      meeting: "HTM2 2021",
-      change: "Uppdaterad enl. Policy för Policyer",
-      who: "Kaspian Jakobsson",
+      meeting: [HTM2 2021],
+      change: [Uppdaterad enl. Policy för Policyer],
+      who: [Kaspian Jakobsson],
     ),
   ),
 )

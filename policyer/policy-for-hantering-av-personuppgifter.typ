@@ -12,11 +12,31 @@
     Sektionen i sin helhet.
   ],
   history: (
-    (meeting: "S24 2018", change: "Antagen på styrelsemöte", who: "-"),
-    (meeting: "HTM2 2021", change: "Uppdaterad enl. Policy för Policyer", who: "-"),
-    (meeting: "VTM-extra 2023", change: "Uppdaterad enl. Policy för styrdokument", who: "-"),
-    (meeting: "VTM-extra 2023", change: "Uppdaterad", who: "Rafael Holgersson"),
-    (meeting: "HTM1 2025", change: "Uppdaterad", who: "Isak Kallini och Felix Ohrgren"),
+    (
+      meeting: [S24 2018],
+      change: [Antagen på styrelsemöte],
+      who: [-],
+    ),
+    (
+      meeting: [HTM2 2021],
+      change: [Uppdaterad enl. Policy för Policyer],
+      who: [-],
+    ),
+    (
+      meeting: [VTM-extra 2023],
+      change: [Uppdaterad enl. Policy för styrdokument],
+      who: [-],
+    ),
+    (
+      meeting: [VTM-extra 2023],
+      change: [Uppdaterad],
+      who: [Rafael Holgersson],
+    ),
+    (
+      meeting: [HTM1 2025],
+      change: [Uppdaterad],
+      who: [Isak Kallini och Felix Ohrgren],
+    ),
   ),
 )
 

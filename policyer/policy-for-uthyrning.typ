@@ -13,9 +13,9 @@
   ],
   history: (
     (
-      meeting: "HTM1 2026",
-      change: "Ursprungligt utkast färdigställt",
-      who: "Ludwig Gehlsdorf",
+      meeting: [HTM1 2026],
+      change: [Ursprungligt utkast färdigställt],
+      who: [Ludwig Gehlsdorf],
     ),
   ),
 )
