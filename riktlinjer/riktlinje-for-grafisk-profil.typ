@@ -16,24 +16,24 @@
   ],
   history: (
     (
-      meeting: "-",
-      change: "Skriven av Kaspian Jakobsson, 2021",
-      who: "-",
+      meeting: [-],
+      change: [Skriven av Kaspian Jakobsson, 2021],
+      who: [-],
     ),
     (
-      meeting: "HTM2 2021",
-      change: "Ursprungligen antagen enligt beslut",
-      who: "-",
+      meeting: [HTM2 2021],
+      change: [Ursprungligen antagen enligt beslut],
+      who: [-],
     ),
     (
-      meeting: "VTM-extra 2023",
-      change: "Dokumentet omformades från att vara en policy till att bli en riktlinje",
-      who: "-",
+      meeting: [VTM-extra 2023],
+      change: [Dokumentet omformades från att vara en policy till att bli en riktlinje],
+      who: [-],
     ),
     (
-      meeting: "HTM1 2026",
+      meeting: [HTM1 2026],
       change: [Ändrade typsättningssystem från #LaTeX till Typst],
-      who: "Dag Hemberg och Nelli Skogman",
+      who: [Dag Hemberg och Nelli Skogman],
     ),
   ),
 )

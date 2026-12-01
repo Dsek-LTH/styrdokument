@@ -13,24 +13,24 @@
   ],
   history: (
     (
-      meeting: "HTM1 2016",
-      change: "Ursprungligen antagen enligt beslut",
-      who: "-",
+      meeting: [HTM1 2016],
+      change: [Ursprungligen antagen enligt beslut],
+      who: [-],
     ),
     (
-      meeting: "HTM1 2021",
-      change: "Omarbetning fastställd enligt beslut (samt motionär)",
-      who: "Sean Jentz, Aktivitetsansvarig 2021",
+      meeting: [HTM1 2021],
+      change: [Omarbetning fastställd enligt beslut (samt motionär)],
+      who: [Sean Jentz, Aktivitetsansvarig 2021],
     ),
     (
-      meeting: "VTM-extra 2023",
-      change: "Uppdaterad enl. Policy för styrdokument",
-      who: "-",
+      meeting: [VTM-extra 2023],
+      change: [Uppdaterad enl. Policy för styrdokument],
+      who: [-],
     ),
     (
-      meeting: "HTM1 2023",
-      change: "Uppdaterad",
-      who: "Framtidsutskottet",
+      meeting: [HTM1 2023],
+      change: [Uppdaterad],
+      who: [Framtidsutskottet],
     ),
   ),
 )
