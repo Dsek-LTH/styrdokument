@@ -13,24 +13,24 @@
   ],
   history: (
     (
-      meeting: "-",
-      change: "Utkast färdigställt",
-      who: "David Jobrant, Informationsansvarig 21/22, Victor Winkelmann, Näringslivsansvarig 21/22",
+      meeting: [-],
+      change: [Utkast färdigställt],
+      who: [David Jobrant, Informationsansvarig 21/22, Victor Winkelmann, Näringslivsansvarig 21/22],
     ),
     (
-      meeting: "VTM 2021",
-      change: "Antagen",
-      who: "-",
+      meeting: [VTM 2021],
+      change: [Antagen],
+      who: [-],
     ),
     (
-      meeting: "HTM2 2021",
-      change: "Uppdaterad enl. Policy för Policyer",
-      who: "-",
+      meeting: [HTM2 2021],
+      change: [Uppdaterad enl. Policy för Policyer],
+      who: [-],
     ),
     (
-      meeting: "VTM-extra 2023",
-      change: "Dokumentet omformades från att vara en policy till att bli en riktlinje",
-      who: "-",
+      meeting: [VTM-extra 2023],
+      change: [Dokumentet omformades från att vara en policy till att bli en riktlinje],
+      who: [-],
     ),
   ),
 )

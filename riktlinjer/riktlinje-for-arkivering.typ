@@ -13,14 +13,14 @@
   ],
   history: (
     (
-      meeting: "-",
-      change: "Utkast färdigställt av",
-      who: "Arkivarie 2015-2023 Rasmus Göransson, Arkivarier 2023-2024 Jacob Annefors, Philip Nielsen och Mikolaj Sinicka, Arkivarier 2024 Axel Hartwig och Jacob Johansson, Vice Informationsansvarig 2024 Anahita Chavan, Informationsansvarig 2024 Dag Hemberg",
+      meeting: [-],
+      change: [Utkast färdigställt av],
+      who: [Arkivarie 2015-2023 Rasmus Göransson, Arkivarier 2023-2024 Jacob Annefors, Philip Nielsen och Mikolaj Sinicka, Arkivarier 2024 Axel Hartwig och Jacob Johansson, Vice Informationsansvarig 2024 Anahita Chavan, Informationsansvarig 2024 Dag Hemberg],
     ),
     (
-      meeting: "S21 2024",
-      change: "Riktlinje antagen",
-      who: "-",
+      meeting: [S21 2024],
+      change: [Riktlinje antagen],
+      who: [-],
     ),
   ),
 )

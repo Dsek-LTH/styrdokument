@@ -290,16 +290,16 @@ Vice aktivitetsansvarig hjälper Aktivitetsansvarig i dennes arbete.
 Coach ska för sektionen arrangera fotbollslagets verksamhet.
 
 / Åligganden:
-Det åligger Coach
-- att hålla i fotbollslagets träningar och verksamhet.
+  Det åligger Coach
+  - att hålla i fotbollslagets träningar och verksamhet.
 
 === D-sportare
 
 D-sportare arrangerar för sektionen turneringar inom E-sport.
 
 / Åligganden:
-Det åligger D-sportare
-- att arrangera E-sportsturneringar för sektionen.
+  Det åligger D-sportare
+  - att arrangera E-sportsturneringar för sektionen.
 
 === Idrottsförman
 
@@ -429,8 +429,8 @@ Vice Cafémästare hjälper Cafémästaren i dennes arbete.
 Stekare tillagar varor som används i maträtterna som serveras i Café iDét.
 
 / Åligganden:
-Det åligger Stekare
-- att med lämpligt intervall tillaga mat åt Cafémästeriets dagliga verksamhet, så att det finns tillgängligt vid behov.
+  Det åligger Stekare
+  - att med lämpligt intervall tillaga mat åt Cafémästeriets dagliga verksamhet, så att det finns tillgängligt vid behov.
 
 === Bakis
 

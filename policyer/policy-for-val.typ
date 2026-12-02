@@ -12,22 +12,70 @@
     Alla val som behandlas på sektionen bortsett från val hanterade av Studierådet, med undantag för posten Posten.
   ],
   history: (
-    (meeting: "-", change: "Utkast färdigställt", who: "Anna Qvil"),
-    (meeting: "VTM-extra 2019", change: "Ursprungligen antagen enligt beslut", who: "-"),
-    (meeting: "HTM1 2021", change: "Uppdaterad", who: "-"),
-    (meeting: "S13 2021", change: "Uppdaterad", who: "-"),
-    (meeting: "HTM2 2021", change: "Uppdaterad enl. Policy för Policyer", who: "-"),
-    (meeting: "VTM 2023", change: "Uppdaterad", who: "-"),
-    (meeting: "VTM-extra 2023", change: "Uppdaterad", who: "-"),
-    (meeting: "VTM-extra 2023", change: "Uppdaterad enl. Policy för styrdokument", who: "-"),
-    (meeting: "HTM1 2023", change: "Uppdaterad", who: "-"),
-    (meeting: "HTM2 2023", change: "Uppdaterad", who: "-"),
-    (meeting: "HTM1 2025", change: "Uppdaterad", who: "-"),
-    (meeting: "HTM2 2025", change: "Uppdaterad", who: "-"),
     (
-      meeting: "HTM1 2026",
+      meeting: [-],
+      change: [Utkast färdigställt],
+      who: [Anna Qvil],
+    ),
+    (
+      meeting: [VTM-extra 2019],
+      change: [Ursprungligen antagen enligt beslut],
+      who: [-],
+    ),
+    (
+      meeting: [HTM1 2021],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [S13 2021],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM2 2021],
+      change: [Uppdaterad enl. Policy för Policyer],
+      who: [-],
+    ),
+    (
+      meeting: [VTM 2023],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [VTM-extra 2023],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [VTM-extra 2023],
+      change: [Uppdaterad enl. Policy för styrdokument],
+      who: [-],
+    ),
+    (
+      meeting: [HTM1 2023],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM2 2023],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM1 2025],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM2 2025],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM1 2026],
       change: [Omfattande omarbetning, sammanslagen med Policy för valberedningsarbete. Se @appendix-c],
-      who: "Framtidsutskottet",
+      who: [Framtidsutskottet],
     ),
   ),
 )

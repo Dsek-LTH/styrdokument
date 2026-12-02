@@ -12,8 +12,16 @@
     Policyn gäller för alla ännu ej befintliga funktionärsposter som kan komma att uppstå inom sektionen, oavsett om de är kopplade till ett utskott, till en särskild verksamhet eller avser en mer fristående funktion. Policyn omfattar inte redan befintliga poster som regleras i sektionens reglemente.
   ],
   history: (
-    (meeting: "-", change: "Utkast färdigställt", who: "Måns Bard Nilsson"),
-    (meeting: "HTM1 2025", change: "Ursprungligen antagen enligt beslut", who: "-"),
+    (
+      meeting: [-],
+      change: [Utkast färdigställt],
+      who: [Måns Bard Nilsson],
+    ),
+    (
+      meeting: [HTM1 2025],
+      change: [Ursprungligen antagen enligt beslut],
+      who: [-],
+    ),
   ),
 )
 

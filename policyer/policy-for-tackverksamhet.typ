@@ -12,20 +12,76 @@
     Sektionen i sin helhet.
   ],
   history: (
-    (meeting: "HTM 2 2016", change: "Antagen", who: "-"),
-    (meeting: "HTM2 2018", change: "Uppdaterad", who: "-"),
-    (meeting: "HTM2 2019", change: "Uppdaterad", who: "-"),
-    (meeting: "VTM 2020", change: "Uppdaterad", who: "-"),
-    (meeting: "HTM1 2020", change: "Uppdaterad", who: "-"),
-    (meeting: "HTM2 2021", change: "Uppdaterad enl. Policy för Policyer", who: "Kaspian Jakobsson"),
-    (meeting: "HTM1 2022", change: "Uppdaterad", who: "-"),
-    (meeting: "VTM 2023", change: "Uppdaterad", who: "-"),
-    (meeting: "VTM-extra 2023", change: "Uppdaterad enl. Policy för styrdokument", who: "-"),
-    (meeting: "HTM1 2023", change: "Uppdaterad", who: "-"),
-    (meeting: "HTM2 2023", change: "Uppdaterad", who: "-"),
-    (meeting: "HTM2 2025", change: "Uppdaterad", who: "-"),
-    (meeting: "VTM-extra 2026", change: "Uppdaterad", who: "-"),
-    (meeting: "HTM1 2026", change: "Uppdaterad", who: "Ludwig Gehlsdorf, David Mitterer Stråhle och Loke Bahr"),
+    (
+      meeting: [HTM 2 2016],
+      change: [Antagen],
+      who: [-],
+    ),
+    (
+      meeting: [HTM2 2018],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM2 2019],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [VTM 2020],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM1 2020],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM2 2021],
+      change: [Uppdaterad enl. Policy för Policyer],
+      who: [Kaspian Jakobsson],
+    ),
+    (
+      meeting: [HTM1 2022],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [VTM 2023],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [VTM-extra 2023],
+      change: [Uppdaterad enl. Policy för styrdokument],
+      who: [-],
+    ),
+    (
+      meeting: [HTM1 2023],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM2 2023],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM2 2025],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [VTM-extra 2026],
+      change: [Uppdaterad],
+      who: [-],
+    ),
+    (
+      meeting: [HTM1 2026],
+      change: [Uppdaterad],
+      who: [Ludwig Gehlsdorf, David Mitterer Stråhle och Loke Bahr],
+    ),
   ),
 )
 

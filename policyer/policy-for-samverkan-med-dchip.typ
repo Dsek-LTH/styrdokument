@@ -12,9 +12,21 @@
     Sektionen i sin helhet.
   ],
   history: (
-    (meeting: "VTM-extra 2023", change: "Policyn framtogs", who: "Hampus Serneke"),
-    (meeting: "HTM2 2024", change: "Uppdaterad", who: "Emma Haggren"),
-    (meeting: "HTM2 2025", change: "Uppdaterad", who: "-"),
+    (
+      meeting: [VTM-extra 2023],
+      change: [Policyn framtogs],
+      who: [Hampus Serneke],
+    ),
+    (
+      meeting: [HTM2 2024],
+      change: [Uppdaterad],
+      who: [Emma Haggren],
+    ),
+    (
+      meeting: [HTM2 2025],
+      change: [Uppdaterad],
+      who: [-],
+    ),
   ),
 )
 

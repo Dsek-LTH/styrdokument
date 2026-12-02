@@ -13,24 +13,24 @@
   ],
   history: (
     (
-      meeting: "-",
-      change: "Utkast färdigställt",
-      who: "Joel Bäcker, Skattmästare 2021, Josefin Wetterstrand, Vice Ordförande 2021, David Jobrant, Informationsansvarig 2021 och Victor Winkelmann, Näringslivsansvarig 2021",
+      meeting: [-],
+      change: [Utkast färdigställt],
+      who: [Joel Bäcker, Skattmästare 2021, Josefin Wetterstrand, Vice Ordförande 2021, David Jobrant, Informationsansvarig 2021 och Victor Winkelmann, Näringslivsansvarig 2021],
     ),
     (
-      meeting: "VTM-extra 2021",
-      change: "Antagen",
-      who: "-",
+      meeting: [VTM-extra 2021],
+      change: [Antagen],
+      who: [-],
     ),
     (
-      meeting: "VTM-extra 2023",
-      change: "Dokumentet omformades från att vara en policy till att bli en riktlinje",
-      who: "-",
+      meeting: [VTM-extra 2023],
+      change: [Dokumentet omformades från att vara en policy till att bli en riktlinje],
+      who: [-],
     ),
     (
-      meeting: "HTM1 2026",
-      change: "Dokumentet omformades från en riktlinje till en policy",
-      who: "-",
+      meeting: [HTM1 2026],
+      change: [Dokumentet omformades från en riktlinje till en policy],
+      who: [-],
     ),
   ),
 )

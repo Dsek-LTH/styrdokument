@@ -15,9 +15,9 @@
   ],
   history: (
     (
-      meeting: "S16 2026",
-      change: "Ursprungligen antagen",
-      who: "Styrelsen genom Ella Svensson",
+      meeting: [S16 2026],
+      change: [Ursprungligen antagen],
+      who: [Styrelsen genom Ella Svensson],
     ),
   ),
 )
