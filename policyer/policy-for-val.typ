@@ -213,7 +213,7 @@ På mötet ska kandidater få tid för att tala och tid för att ta emot frågor
   columns: 3,
   stroke: none,
   table.header([], [Styrelsemedlem], [Annan post]),
-  [Tid för talan], [7 minuter], [4 minuter],
+  [Tid för talan], [5 minuter], [3 minuter],
   [Tid för frågor], [8 minuter], [5 minuter],
 ))
 
