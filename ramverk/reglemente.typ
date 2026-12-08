@@ -178,7 +178,7 @@ Sektionen har ett antal policyer som fungerar som förlängningar av reglementet
   Samtliga funktionärsposter har mandatperioden kalenderår (1/1 -- 31/12), om inget annat anges.
 
 / Utskottsfunktionärer:
-  Förutom de poster som listas per utskott kan varje utskott även ha utskottsfunktionärer utan fördefinierade åligganden, som kan väljas in av utskottsordförande då det anses lämpligt.
+  Förutom de poster som listas per utskott kan varje utskott även ha utskottsfunktionärer utan fördefinierade åligganden. Dessa väljs in av styrelsen på förslag av utskottsordförande eller person som denne delegerat uppgiften till, när utskottsordförande bedömer det lämpligt.
 
 // ▄█████ ▄▄▄▄▄▄ ▄▄ ▄▄ ▄▄▄▄
 // ▀▀▀▄▄▄   ██   ▀███▀ ██▄█▄
