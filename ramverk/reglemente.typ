@@ -38,6 +38,9 @@
   - Anu Uus \
     _Invald på HTM1 2022 för sina insatser och sitt stora engagemang som Inspektrix under en lång tid._
 
+  - Johan Nilsson \
+    _Invald på HTM2 2026 för sitt arbete som Husprefekt. Hans stöttning gentemot sektionens verksamhet har varit ovärdelig genom år._
+
 / Grundarna av D-sektionen inom TLTH:
   Grundarna av D-sektionen inom TLTH är:
 
@@ -1733,7 +1736,7 @@ Tilldelas de personer som varit vald funktionär inom samma utskott i tre hela �
 
 == Rosa Pantern
 
-Rosa Pantern är ett diplom som utdelas av Studierådsordförande och Ordförande på årligt ordenskapitel, till person som de har funnit dels innehaft förtroendeuppdrag inom D-sektionen, dels på olika sätt verkat mycket föredömligt för D-sektionen, samt klarat överväldigande majoritet av sina studier på utsatt tid.
+Rosa Pantern är en utmärkelse som utdelas av Studierådsordförande och Ordförande på årligt ordenskapitel, till person som de har funnit dels innehaft förtroendeuppdrag inom D-sektionen, dels på olika sätt verkat mycket föredömligt för D-sektionen, samt klarat överväldigande majoritet av sina studier på utsatt tid. Denna utmärkelse består av en medalj samt ett diplom. Rosa pantern-utmärkelsen utdelas till en och samma person endast en gång.
 
 == Gyllene Pekpinnen
 
