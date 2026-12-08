@@ -17,14 +17,14 @@ jobs:
       - name: Set up Typst
         uses: typst-community/setup-typst@v5
         with:
-          typst-version: '0.15.1'
+          typst-version: "0.15.1"
       - name: Download fonts
         run: |
           git clone --depth 1 https://github.com/Dsek-LTH/dsek-typst ../dsek-typst
       - name: Compile documents
         run: |
           mkdir build
-          for filename in stadgar.typ reglemente.typ strategiska-mal.typ policyer/*.typ riktlinjer/*.typ; do
+          for filename in ramverk/*.typ policyer/*.typ riktlinjer/*.typ; do
               typst compile --root . --font-path ../dsek-typst/fonts \
                   "$filename" "build/$(basename "${filename%.typ}").pdf"
           done

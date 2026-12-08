@@ -33,7 +33,7 @@ jobs:
           BASE_DIR: base
         run: |
           mkdir build
-          for filename in stadgar.typ reglemente.typ strategiska-mal.typ policyer/*.typ riktlinjer/*.typ; do
+          for filename in ramverk/*.typ policyer/*.typ riktlinjer/*.typ; do
               name="$(basename "${filename%.typ}")"
               if [ ! -f "$BASE_DIR/$filename" ]; then
                   # Document is new in this pull request; no diff possible
