@@ -242,7 +242,6 @@ Vid namnändringsförslag eller förslag på införande av en ny post eller utsk
   [*Studierådet*], table.vline(), [*The Student Council*],
   [Studierådsordförande], [Head of the Student Council],
   [Vice Studierådsordförande], [Vice Head of the Student Council],
-  [Studierådssekreterare], [Secretary of the Student Council],
   [Studerandeskyddsombud], [Student Safety Representative],
   [Årskursrepresentant], [Class Representative],
   [Studentrepresentant i \[...\]], [Student Representative of \[...\]],

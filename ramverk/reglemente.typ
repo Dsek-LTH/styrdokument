@@ -1343,7 +1343,6 @@ Skattförmannen hjälper Skattmästaren i dennes arbete.
   Studierådet utgörs av posterna
   - Studierådsordförande
   - Vice Studierådsordförande
-  - Studierådssekreterare
   - Programledningsrepresentant
   - Institutionsledningsrepresentant
   - Årskursrepresentant
@@ -1367,17 +1366,8 @@ Vice Studierådsordförande hjälper Studierådsordförande i dennes arbete.
   Det åligger Vice Studierådsordförande
   - att hjälpa Studierådsordförande i dennes arbete
   - att överta Studierådsordförandes funktion i dennes frånvaro
-
-=== Studierådssekreterare
-
-Studierådssekreterare för protokoll under studierådsmöten.
-
-/ Åligganden:
-  Det åligger Studierådssekreterare
-  - att föra protokoll under studierådsmöten, samt
-  - att se till att dessa förs upp på D-sektionens hemsida.
-
-/ Mandatperiod: Studierådssekreterares mandatperiod är 1 juli -- 30 juni.
+  - att föra protokoll under Studierådets möten
+  - att se till att dessa protokoll publiceras på D-sektionens hemsida
 
 === Programledningsrepresentant
 
