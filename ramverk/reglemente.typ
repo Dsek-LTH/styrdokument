@@ -732,9 +732,10 @@ Skald ansvarar för sångboken och ser till att den är uppdaterad och studentik
   Källarmästeriet utgörs av posterna
   - Källarmästare
   - Vice Källarmästare
-  - Bilansvarig
-  - Ljud- och ljusansvarig
-  - Trädgårdsmästare
+  - Biltomte
+  - Ljud- och ljusmästare
+  - Trädgårdstomte
+  - Hustomte
 
 === Källarmästare
 
@@ -754,31 +755,40 @@ Vice Källarmästare hjälper Källarmästaren i dennes arbete.
   - att hjälpa Källarmästaren i dennes arbete, samt
   - att överta Källarmästarens funktion i dennes frånvaro.
 
-=== Bilansvarig
+=== Biltomte
 
-Bilansvarig är ansvarig för sektionens bil(ar) då sådan(a) finns.
+Biltomte är ansvarig för sektionens bil(ar) då sådan(a) finns.
 
 / Åligganden:
-  Det åligger Bilansvarig
+  Det åligger Biltomte
   - att se till att sektionens bil är i ett kördugligt skick, samt
   - att se till att besiktning och däckbyte utförs i tid.
 
-=== Ljud- och ljusansvarig
+=== Ljud- och ljusmästare
 
-Ljud- och ljusansvarig är ansvarig för sektionens ljud- och ljusutrustning.
+Ljud- och ljusmästare är ansvarig för sektionens ljud- och ljusutrustning.
 
 / Åligganden:
-  Det åligger Ljud- och ljusansvarig
+  Det åligger Ljud- och ljusmästare
   - att sköta och om serva iDéts ljud- och ljusutrustning, samt
   - att då utrustningen skall användas åtse att kompetent personal finns på plats för att sköta densamma.
 
-=== Trädgårdsmästare
+=== Trädgårdstomte
 
-Trädgårdsmästare har hand om sektionens växter.
+Trädgårdstomte har hand om sektionens växter.
 
 / Åligganden:
-  Det åligger Trädgårdsmästare
+  Det åligger Trädgårdstomte
   - att sköta sektionens växter.
+
+=== Hustomte
+
+Hustomte hjälper utskottet i dess åligganden.
+
+/ Åligganden:
+  Det åligger Hustomte
+  - att hjälpa Källarmästaren, Biltomte, Ljud- och ljusmästare och Trädgårdstomte i deras arbete, samt
+  - att vägleda funktionärer och övriga sektionsmedlemmar i projekt och uppgifter inom Källarmästeriet.
 
 
 // ██▄  ▄██ ▄▄▄▄▄ ▄▄▄▄   ▄▄▄  ▄▄      ▄▄ ▄▄▄▄▄ ▄▄    ▄▄▄▄▄ ▄▄    ▄▄▄▄▄

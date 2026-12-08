@@ -339,10 +339,6 @@ Utskottsordförande bestämmer huruvida de vill ha feedback på valprocessen.
     - Brunchmästare
     - Inventarieansvarig
 
-    == Källarmästeriet
-    - Trädgårdsmästare
-    - Bilansvarig
-
     == Aktivitetsutskottet
     - Idrottsförman
     - LAN-partyansvarig
