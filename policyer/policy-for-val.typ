@@ -187,6 +187,10 @@ Valet av root och DWWW-ansvarig valbereds av en utskottsvalberedning som sammans
 
 Utskottsvalberedningen ska stadfästas av styrelsen på ett styrelsemöte.
 
+== Inspektor
+
+Inför HTM1 skall valberedningen samråda med sittande inspektor och lägga fram ett förslag till mötet om att utlysa eller inte utlysa val till inspektor. Om val utlyses görs det enligt detta dokument. Om val inte utlyses blir sittande Inspektor automatiskt valberedningens förslag till HTM-val, där personen presenterar sig på samma sätt som beskrivs nedan.
+
 == Valförande
 
 === Motkandidatur
