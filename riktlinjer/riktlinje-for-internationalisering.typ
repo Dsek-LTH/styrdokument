@@ -271,9 +271,10 @@ Vid namnändringsförslag eller förslag på införande av en ny post eller utsk
   [*Källarmästeriet*], table.vline(), [*The Facilities Committee*],
   [Källarmästare], [Head of Facilities],
   [Vice Källarmästare], [Vice Head of Facilities],
-  [Ljud- och ljusansvarig], [Audiovisual Technician],
-  [Trädgårdsmästare], [Gardener],
-  [Bilansvarig], [Guild Car Mechanic],
+  [Ljud- och ljusmästare], [Audiovisual Technician],
+  [Trädgårdstomte], [Garden Gnome],
+  [Biltomte], [Guild Car Mechanic],
+  [Hustomte], [Elf],
 )
 
 === Aktivitetsutskottet
