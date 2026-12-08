@@ -248,7 +248,7 @@
   Valbarhet till funktionärspost regleras av var sektionsmedlems medlemstyp. Valbarhet till inspektor regleras av §16.2. Valbarhet till revisor är öppet för allmänheten.
 
 / Fyllnadsval:
-  Styrelsemedlemmar, revisorer, inspektor, valberedning, vice skattmästare, skattförman och Framtidsordförande kan endast väljas av sektionsmöte. Representanter i universitetets organ kan endast nomineras av sektionsmöte eller studierådet. Fyllnadsval av övriga funktionärer kan förrättas av styrelsen.
+  Styrelsemedlemmar, revisorer, inspektor, valberedning, vice skattmästare, skattförman, Trivselmästare och Framtidsordförande kan endast väljas av sektionsmöte. Representanter i universitetets organ kan endast nomineras av sektionsmöte eller studierådet. Fyllnadsval av övriga funktionärer kan förrättas av styrelsen.
 
 / Entledigande:
   Funktionär kan bli entledigad av den instans som har valt denne. Sektionsmötet äger rätt att med kvalificerad majoritet entlediga alla funktionärer.
