@@ -1340,7 +1340,7 @@ Skattförmannen hjälper Skattmästaren i dennes arbete.
   + Inspektor
 
 / Kallelse:
-  Kallelse till studierådsmöte samt föredragningslista skall senast fem dagar före sammanträdet anslås skriftligen i sektionslokalen där alla sektionsmedlemmar kan se.
+  Kallelse till studierådsmöte samt föredragningslista skall senast fem dagar före sammanträdet anslås på ett synligt sätt på sektionens hemsida.
 
 / Funktionärer:
   Studierådet utgörs av posterna
