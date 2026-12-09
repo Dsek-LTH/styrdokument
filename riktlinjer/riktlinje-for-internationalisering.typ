@@ -242,7 +242,6 @@ Vid namnändringsförslag eller förslag på införande av en ny post eller utsk
   [*Studierådet*], table.vline(), [*The Student Council*],
   [Studierådsordförande], [Head of the Student Council],
   [Vice Studierådsordförande], [Vice Head of the Student Council],
-  [Studierådssekreterare], [Secretary of the Student Council],
   [Studerandeskyddsombud], [Student Safety Representative],
   [Årskursrepresentant], [Class Representative],
   [Studentrepresentant i \[...\]], [Student Representative of \[...\]],
@@ -272,9 +271,10 @@ Vid namnändringsförslag eller förslag på införande av en ny post eller utsk
   [*Källarmästeriet*], table.vline(), [*The Facilities Committee*],
   [Källarmästare], [Head of Facilities],
   [Vice Källarmästare], [Vice Head of Facilities],
-  [Ljud- och ljusansvarig], [Audiovisual Technician],
-  [Trädgårdsmästare], [Gardener],
-  [Bilansvarig], [Guild Car Mechanic],
+  [Ljud- och ljusmästare], [Audiovisual Technician],
+  [Trädgårdstomte], [Garden Gnome],
+  [Biltomte], [Guild Car Mechanic],
+  [Hustomte], [Elf],
 )
 
 === Aktivitetsutskottet

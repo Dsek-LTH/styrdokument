@@ -187,6 +187,10 @@ Valet av root och DWWW-ansvarig valbereds av en utskottsvalberedning som sammans
 
 Utskottsvalberedningen ska stadfästas av styrelsen på ett styrelsemöte.
 
+== Inspektor
+
+Inför HTM1 skall valberedningen samråda med sittande inspektor och lägga fram ett förslag till mötet om att utlysa eller inte utlysa val till inspektor. Om val utlyses görs det enligt detta dokument. Om val inte utlyses blir sittande Inspektor automatiskt valberedningens förslag till HTM-val, där personen presenterar sig på samma sätt som beskrivs nedan.
+
 == Valförande
 
 === Motkandidatur
@@ -209,7 +213,7 @@ På mötet ska kandidater få tid för att tala och tid för att ta emot frågor
   columns: 3,
   stroke: none,
   table.header([], [Styrelsemedlem], [Annan post]),
-  [Tid för talan], [7 minuter], [4 minuter],
+  [Tid för talan], [5 minuter], [3 minuter],
   [Tid för frågor], [8 minuter], [5 minuter],
 ))
 
@@ -334,10 +338,6 @@ Utskottsordförande bestämmer huruvida de vill ha feedback på valprocessen.
     - Stekare
     - Brunchmästare
     - Inventarieansvarig
-
-    == Källarmästeriet
-    - Trädgårdsmästare
-    - Bilansvarig
 
     == Aktivitetsutskottet
     - Idrottsförman
