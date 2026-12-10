@@ -257,6 +257,7 @@ Vid namnändringsförslag eller förslag på införande av en ny post eller utsk
   [Näringslivsansvarig], [Head of Corporate Relations],
   [Vice Näringslivsansvarig], [Vice Head of Corporate Relations],
   [Näringslivskoordinator], [Corporate Relations Coordinator],
+  [Entrepenörsansvarig], [Incubator],
   [*Alumnigruppen*], [*The Alumni Committee*],
   [Alumniansvarig], [Head of the Alumni Committee],
   [Alumnigruppsmedlem], [Member of the Alumni Committee],
