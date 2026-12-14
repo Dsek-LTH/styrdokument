@@ -38,6 +38,9 @@
   - Anu Uus \
     _Invald på HTM1 2022 för sina insatser och sitt stora engagemang som Inspektrix under en lång tid._
 
+  - Johan Nilsson \
+    _Invald på HTM2 2026 för sitt arbete som Husprefekt. Hans stöttning gentemot sektionens verksamhet har varit ovärdelig genom år._
+
 / Grundarna av D-sektionen inom TLTH:
   Grundarna av D-sektionen inom TLTH är:
 
@@ -175,7 +178,7 @@ Sektionen har ett antal policyer som fungerar som förlängningar av reglementet
   Samtliga funktionärsposter har mandatperioden kalenderår (1/1 -- 31/12), om inget annat anges.
 
 / Utskottsfunktionärer:
-  Förutom de poster som listas per utskott kan varje utskott även ha utskottsfunktionärer utan fördefinierade åligganden, som kan väljas in av utskottsordförande då det anses lämpligt.
+  Förutom de poster som listas per utskott kan varje utskott även ha utskottsfunktionärer utan fördefinierade åligganden. Dessa väljs in av styrelsen på förslag av utskottsordförande eller person som denne delegerat uppgiften till, när utskottsordförande bedömer det lämpligt.
 
 // ▄█████ ▄▄▄▄▄▄ ▄▄ ▄▄ ▄▄▄▄
 // ▀▀▀▄▄▄   ██   ▀███▀ ██▄█▄
@@ -729,9 +732,10 @@ Skald ansvarar för sångboken och ser till att den är uppdaterad och studentik
   Källarmästeriet utgörs av posterna
   - Källarmästare
   - Vice Källarmästare
-  - Bilansvarig
-  - Ljud- och ljusansvarig
-  - Trädgårdsmästare
+  - Biltomte
+  - Ljud- och ljusmästare
+  - Trädgårdstomte
+  - Hustomte
 
 === Källarmästare
 
@@ -751,31 +755,40 @@ Vice Källarmästare hjälper Källarmästaren i dennes arbete.
   - att hjälpa Källarmästaren i dennes arbete, samt
   - att överta Källarmästarens funktion i dennes frånvaro.
 
-=== Bilansvarig
+=== Biltomte
 
-Bilansvarig är ansvarig för sektionens bil(ar) då sådan(a) finns.
+Biltomte är ansvarig för sektionens bil(ar) då sådan(a) finns.
 
 / Åligganden:
-  Det åligger Bilansvarig
+  Det åligger Biltomte
   - att se till att sektionens bil är i ett kördugligt skick, samt
   - att se till att besiktning och däckbyte utförs i tid.
 
-=== Ljud- och ljusansvarig
+=== Ljud- och ljusmästare
 
-Ljud- och ljusansvarig är ansvarig för sektionens ljud- och ljusutrustning.
+Ljud- och ljusmästare är ansvarig för sektionens ljud- och ljusutrustning.
 
 / Åligganden:
-  Det åligger Ljud- och ljusansvarig
+  Det åligger Ljud- och ljusmästare
   - att sköta och om serva iDéts ljud- och ljusutrustning, samt
   - att då utrustningen skall användas åtse att kompetent personal finns på plats för att sköta densamma.
 
-=== Trädgårdsmästare
+=== Trädgårdstomte
 
-Trädgårdsmästare har hand om sektionens växter.
+Trädgårdstomte har hand om sektionens växter.
 
 / Åligganden:
-  Det åligger Trädgårdsmästare
+  Det åligger Trädgårdstomte
   - att sköta sektionens växter.
+
+=== Hustomte
+
+Hustomte hjälper utskottet i dess åligganden.
+
+/ Åligganden:
+  Det åligger Hustomte
+  - att hjälpa Källarmästaren, Biltomte, Ljud- och ljusmästare och Trädgårdstomte i deras arbete, samt
+  - att vägleda funktionärer och övriga sektionsmedlemmar i projekt och uppgifter inom Källarmästeriet.
 
 
 // ██▄  ▄██ ▄▄▄▄▄ ▄▄▄▄   ▄▄▄  ▄▄      ▄▄ ▄▄▄▄▄ ▄▄    ▄▄▄▄▄ ▄▄    ▄▄▄▄▄
@@ -1337,13 +1350,12 @@ Skattförmannen hjälper Skattmästaren i dennes arbete.
   + Inspektor
 
 / Kallelse:
-  Kallelse till studierådsmöte samt föredragningslista skall senast fem dagar före sammanträdet anslås skriftligen i sektionslokalen där alla sektionsmedlemmar kan se.
+  Kallelse till studierådsmöte samt föredragningslista skall senast fem dagar före sammanträdet anslås på ett synligt sätt på sektionens hemsida.
 
 / Funktionärer:
   Studierådet utgörs av posterna
   - Studierådsordförande
   - Vice Studierådsordförande
-  - Studierådssekreterare
   - Programledningsrepresentant
   - Institutionsledningsrepresentant
   - Årskursrepresentant
@@ -1367,17 +1379,8 @@ Vice Studierådsordförande hjälper Studierådsordförande i dennes arbete.
   Det åligger Vice Studierådsordförande
   - att hjälpa Studierådsordförande i dennes arbete
   - att överta Studierådsordförandes funktion i dennes frånvaro
-
-=== Studierådssekreterare
-
-Studierådssekreterare för protokoll under studierådsmöten.
-
-/ Åligganden:
-  Det åligger Studierådssekreterare
-  - att föra protokoll under studierådsmöten, samt
-  - att se till att dessa förs upp på D-sektionens hemsida.
-
-/ Mandatperiod: Studierådssekreterares mandatperiod är 1 juli -- 30 juni.
+  - att föra protokoll under Studierådets möten
+  - att se till att dessa protokoll publiceras på D-sektionens hemsida
 
 === Programledningsrepresentant
 
@@ -1743,7 +1746,7 @@ Tilldelas de personer som varit vald funktionär inom samma utskott i tre hela �
 
 == Rosa Pantern
 
-Rosa Pantern är ett diplom som utdelas av Studierådsordförande och Ordförande på årligt ordenskapitel, till person som de har funnit dels innehaft förtroendeuppdrag inom D-sektionen, dels på olika sätt verkat mycket föredömligt för D-sektionen, samt klarat överväldigande majoritet av sina studier på utsatt tid.
+Rosa Pantern är en utmärkelse som utdelas av Studierådsordförande och Ordförande på årligt ordenskapitel, till person som de har funnit dels innehaft förtroendeuppdrag inom D-sektionen, dels på olika sätt verkat mycket föredömligt för D-sektionen, samt klarat överväldigande majoritet av sina studier på utsatt tid. Denna utmärkelse består av en medalj samt ett diplom. Rosa pantern-utmärkelsen utdelas till en och samma person endast en gång.
 
 == Gyllene Pekpinnen
 
